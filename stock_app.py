@@ -182,7 +182,7 @@ if analyze_btn:
             for col, (name, ticker, r) in zip(cols, sorted_results):
                 with col:
                     rise = r['rise_prob']
-                  fall = r['fall_prob']
+                    fall = r['fall_prob']
                     if rise >= 55:
                         badge = '<span class="rise-badge">🟢 上昇予測</span>'
                     elif fall >= 55:
